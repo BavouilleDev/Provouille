@@ -1,0 +1,4 @@
+Searchouille - build de validation Alt+Espace pour Windows x64.
+Le lanceur s’attache au raccourci uniquement quand Premiere est au premier plan.
+Ce ZIP remplace uniquement le lanceur ; il ne remplace pas le panneau CCX.
+Les tests en conditions réelles dans Premiere sont distincts du build.

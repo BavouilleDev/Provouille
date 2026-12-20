@@ -1,0 +1,5 @@
+Version 0.1.3 pour Premiere 25.6+ Windows x64
+Fermer Premiere. Installer un seul CCX (Provouille et Searchouille partagent le même identifiant). Lancer Searchouille.exe une fois. Dans Premiere > Fenêtre > Plug-ins UXP, ouvrir le panneau puis ⋯ > Lier Windows. Choisir %LOCALAPPDATA%\Provouille\Bridge. Garder le panneau ouvert. Ctrl+Alt+Espace ouvre le lanceur.
+Le petit panneau masquait les commandes sous la recherche. La vue défilable affiche maintenant la liaison puis l'import JSON en premier. Tab ou flèches pour naviguer, Échap pour revenir. Import réservé au format Searchouille. Le correctif 0.1.2 pour getDisplayName reste inclus. Lanceur et Gridvouille inchangés.
+Ouvrir uniquement sur un projet de test pour la première vérification. Les essais de 0.1.2 ne garantissent pas la validation de cette version.
+Sources : node --test tests/*.test.js puis compresser le contenu de uxp avec manifest.json à la racine du CCX.

@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+body{margin:0;background:#17181b;color:#f5f2ff;font-family:system-ui,sans-serif;font-size:13px}
+main{padding:10px 12px}
+h1{font-size:15px;margin:0;font-weight:650;flex:1}
+.top{display:flex;align-items:center;margin-bottom:8px}
+button,input{color:inherit;background:#222329;border:1px solid #393a45;border-radius:6px;min-height:29px;font-size:12px}
+button{padding:4px 8px;cursor:pointer}
+button:disabled{opacity:.5}
+input{width:100%;padding:5px 8px}
+input:focus,button:focus{border-color:#b8a5ff}
+#options{background:#17181b;min-width:32px}
+#results{margin:6px 0;max-height:300px;overflow:auto}
+.result{display:flex;width:100%;margin:2px 0;align-items:center;text-align:left;border-color:transparent;background:#1d1e23}
+.result[aria-selected="true"]{border-color:#b8a5ff;background:#2c273b}
+.label{flex:1;margin-right:8px}
+.kind{color:#c6b5ff;font-size:10px}
+#status{margin:5px 0;color:#b9b8c5;font-size:11px}
+#settings button{margin:2px}
+#capture{margin:6px 0}
+#effects button{display:block}
+[hidden]{display:none}
+
+
+html,body,main{height:100%;margin:0}
+main{padding:4px;display:flex;flex-direction:column;overflow:auto}
+.top{flex-shrink:0;margin:0 0 3px}
+#settings,#results{overflow:auto;min-height:0;flex:1}
+#settings button{display:block;width:100%;margin:0 0 2px;min-height:30px}
+#query,#status{flex-shrink:0;margin:2px 0}
+#status{max-height:40px;overflow:auto}
+button:focus,input:focus{border:2px solid #ccbfff;background:#403865}

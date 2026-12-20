@@ -1,0 +1,10 @@
+1 x 1, step +4, shuffle 0 seed 1 spacing 0 -> e835070b469953c0, 0 checkout/checkins
+2 x 2, step +4, shuffle 0 seed 1 spacing 0 -> d7e60183c84390c7, 3 checkout/checkins
+4 x 4, step +60, shuffle 0 seed 1 spacing 0 -> a7bd6a6e9fb27188, 15 checkout/checkins
+4 x 4, step +60, shuffle 1 seed 1 spacing 0 -> 6b081c0f3374b763, 15 checkout/checkins
+4 x 4, step +60, shuffle 1 seed 7 spacing 0 -> 80403596f9a28d31, 15 checkout/checkins
+4 x 4, step -60, shuffle 1 seed 7 spacing 0 -> bb73aadf74ed84ff, 15 checkout/checkins
+4 x 4, step +4, shuffle 0 seed 1 spacing 4 -> fd932315e0434ea7, 15 checkout/checkins
+16 x 16, step +4, shuffle 1 seed 7 spacing 0 -> e78d89b711e2f086, 255 checkout/checkins
+4 x 4, step +0, shuffle 1 seed 7 spacing 0 -> 59e68a6a9f79e5eb, 0 checkout/checkins
+EffectMain setup and pixel-exact parity PASS; test uses emulated host callbacks, not Premiere.

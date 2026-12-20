@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+target/
+node_modules/
+release/
+toolchain/
+*.aex
+*.exe
+*.ccx
+*.zip
+.DS_Store
+.env
+.env.*
