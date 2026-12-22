@@ -1,3 +1,5 @@
+> **Bêta actuelle :** [Searchouille 0.2.5 R2, presets Adobe natifs et Alt + Espace](native-beta/README.md). Le contenu ci-dessous concerne la version historique.
+
 # Searchouille
 Palette de recherche pour Premiere 25.6+ (Windows x64 pour la popup au raccourci). Pas de compte, pas de réseau, pas de service distant.
 

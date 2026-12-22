@@ -1,3 +1,5 @@
+> **Searchouille 0.2.5 R2 (bêta actuelle) :** [guide dédié](searchouille/native-beta/README.md). Ce document conserve les instructions pour les anciennes versions 0.1.3 et Gridvouille.
+
 # Provouille · Premiere Pro sous Windows
 
 **Provouille** rassemble Searchouille et Gridvouille. Pour avoir les deux, prends le pack Provouille plutôt que d’installer les deux ZIP séparément. La palette s’ouvre dans Premiere et l’effet natif apparaît dans le panneau Effets.

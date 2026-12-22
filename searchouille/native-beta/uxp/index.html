@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><title>Searchouille</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <main>
+    <div class="top"><h1 id="brand">Searchouille</h1><button id="options" tabindex="0" aria-expanded="false" title="Options" aria-label="Options">•••</button></div>
+    <div id="settings" hidden style="display:none">
+      <button id="connect" tabindex="0">Lier Windows</button>
+      <button id="import" tabindex="0">Importer JSON</button>
+      <button id="save" tabindex="0">Capturer</button>
+      <button id="refresh" tabindex="0">Actualiser</button>
+      <button id="export" tabindex="0">Exporter JSON</button>
+    </div>
+    <div id="status" role="status">Chargement.</div>
+    <input id="query" type="text" placeholder="Rechercher un effet ou un preset" aria-label="Rechercher un effet ou un preset">
+    <div id="results" role="listbox" aria-label="Résultats"></div>
+
+    <div id="capture" hidden>
+        <input id="name" type="text" maxlength="80" placeholder="Nom du preset">
+        <div id="effects"></div>
+      </div>
+
+  </main>
+  <script src="brand.js"></script><script src="main.js"></script>
+</body>
+</html>
